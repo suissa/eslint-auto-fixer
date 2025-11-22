@@ -1,6 +1,6 @@
 {
-  "name": "eslint-auto-fixex",
-  "version": "1.0.0",
+  "name": "eslint-auto-fixer",
+  "version": "0.1.0",
   "description": "Node CLI that auto-fixes TypeScript projects by replaying curated ESLint strategies",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -8,7 +8,7 @@
     "dist"
   ],
   "bin": {
-    "eslint-auto-fixex": "dist/index.js"
+    "eslint-auto-fixer": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",
